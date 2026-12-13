@@ -42270,7 +42270,7 @@
     "importance": 9,
     "reason": "$150M San Jose affordable housing groundbreaking.",
     "firstSeen": "2026-12-10T05:21:23.515Z",
-    "covered": false
+    "covered": "2026-12-13T05:47:11.647Z"
   },
   "tyler city council approves major housing project mixed use development": {
     "title": "Tyler City Council approves major housing project, mixed-use development - cbs19.tv",
@@ -42567,7 +42567,7 @@
     "importance": 8,
     "reason": "Cupertino approves 122-home redevelopment.",
     "firstSeen": "2026-12-10T05:21:23.515Z",
-    "covered": false
+    "covered": "2026-12-13T05:47:11.647Z"
   },
   "city of campbell river regulating ai data centre proposals": {
     "title": "City of Campbell River regulating AI data centre proposals - Sooke News Mirror",
@@ -42600,7 +42600,7 @@
     "importance": 8,
     "reason": "Cupertino 122-home approval.",
     "firstSeen": "2026-12-10T05:21:23.515Z",
-    "covered": false
+    "covered": "2026-12-13T05:47:11.647Z"
   },
   "canepa s farewell to san mateo county board tempered by concerns over hiring ex sheriff": {
     "title": "Canepa’s farewell to San Mateo County board tempered by concerns over hiring ex-sheriff - Local News Matters",
@@ -44415,7 +44415,7 @@
     "importance": 7,
     "reason": "81-townhome proposal in Los Gatos.",
     "firstSeen": "2026-12-12T07:19:03.990Z",
-    "covered": false
+    "covered": "2026-12-13T05:47:11.647Z"
   },
   "changing of the guard santa cruz welcomes new mayor as keeley ends 40 year career": {
     "title": "Changing of the guard: Santa Cruz welcomes new mayor as Keeley ends 40-year career",
@@ -45328,6 +45328,545 @@
     "importance": 0,
     "reason": "Advocacy opinion.",
     "firstSeen": "2026-12-12T07:19:03.990Z",
+    "covered": false
+  },
+  "weather forecast for the san francisco bay area": {
+    "title": "Weather forecast for the San Francisco Bay Area",
+    "link": "https://localnewsmatters.org/2026/12/12/weather-forecast-for-the-san-francisco-bay-area/",
+    "source": "Gabe Agcaoili, Bay City News",
+    "published": "2026-12-13T05:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Weather forecast.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "police seize guns from 14 year old planning shooting at fairfield high school": {
+    "title": "Police seize guns from 14-year-old planning shooting at Fairfield high school",
+    "link": "https://localnewsmatters.org/2026/12/12/police-seize-guns-from-14-year-old-planning-shooting-at-fairfield-high-school/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-13T04:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime story in Fairfield, outside core area.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "sebastopol police chief goes into burning house to search for woman inside": {
+    "title": "Sebastopol police chief goes into burning house to search for woman inside",
+    "link": "https://localnewsmatters.org/2026/12/12/sebastopol-police-chief-goes-into-burning-house-to-search-for-woman-inside/",
+    "source": "Roger Coryell, Bay City News",
+    "published": "2026-12-13T03:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Fire rescue in Sonoma County.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "kaiser nurses plan holiday strike over unsafe use of ai": {
+    "title": "Kaiser nurses plan holiday strike over ‘unsafe’ use of AI",
+    "link": "https://localnewsmatters.org/2026/12/12/kaiser-nurses-plan-holiday-strike-over-unsafe-use-of-ai/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-13T02:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Labor strike, no housing angle.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "abhorrent and unnerving man convicted of molesting girl on muni bus in san francisco": {
+    "title": "‘Abhorrent and unnerving’: Man convicted of molesting girl on Muni bus in San Francisco",
+    "link": "https://localnewsmatters.org/2026/12/12/abhorrent-and-unnerving-man-convicted-of-molesting-girl-on-muni-bus-in-san-francisco/",
+    "source": "Gabe Agcaoili, Bay City News",
+    "published": "2026-12-13T01:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "holiday shrubbery shake up the season": {
+    "title": "Holiday Shrubbery: Shake Up the Season",
+    "link": "https://www.paloaltoonline.com/blogs/the-food-party/2026/12/12/holiday-shrubbery-shake-up-the-season/",
+    "source": "Laura Stec",
+    "published": "2026-12-13T00:50:38.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Food feature.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "uber drivers sue over insurance charges they say are inflating company s cut of fares": {
+    "title": "Uber drivers sue over insurance charges they say are inflating company’s cut of fares",
+    "link": "https://localnewsmatters.org/2026/12/12/uber-drivers-sue-over-insurance-charges-they-say-are-inflating-companys-cut-of-fares/",
+    "source": "Levi Sumagaysay, CalMatters",
+    "published": "2026-12-13T00:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Uber lawsuit unrelated to housing.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "golden harvest food bank and chef tini younger collect turkeys and cash in augusta": {
+    "title": "Golden Harvest Food Bank and Chef Tini Younger Collect Turkeys and Cash in Augusta - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFl4bXk4MjlqNkVXSDRGcm0xOHVZSXo0Qy1jUGZUX1dvZWZ4Y1oyeEJvNnNpalBHVmVTNU05bXRTdE1mUEZiS055NU1abXJZVmhUbU5NNXJqN0JMNE5oRlRlSmtCRVJMRzVSS201QXJpN3ZyaGlmYmE5VWtRNXJTZHMtbzIwaU4xTDJDbl9LUl9OVTdubVoyTQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T23:49:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia charity news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "off duty border patrol agent investigated in road rage killing san francisco police say": {
+    "title": "Off-duty Border Patrol agent investigated in road-rage killing, San Francisco police say",
+    "link": "https://localnewsmatters.org/2026/12/12/off-duty-border-patrol-agent-investigated-in-road-rage-killing-san-francisco-police-say/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-12T22:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "war on christmas dallas man accuses city of suppressing his first amendment rights with new ordinance": {
+    "title": "War on Christmas? Dallas Man Accuses City of Suppressing His First Amendment Rights with New Ordinance - The Western Journal",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNjZtSHhuZDRkcldCLV9PbVhGejhWZ3ZSYm9UTVpsbVkwaEVrUEhJcEE2dFBodEt4a085YjlFbDY0Wk9HUkxGNlpab2xfV1JVOGE1NVNsZF9heFlTR0dmaWZrTTAtNlh4OFFvNVdvX0V6WDd2TzhwdFJxb3QyTXUzNFFqdjBTWW1lRmtDQXR2bDlDS0lkMGh3X1FvNzg0NEpWQ0FkVEhtWmtydVd4Y0d6b2FlOFlXcmxhaUE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T20:22:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Dallas news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "pacifica begins emergency construction of wave barrier ahead of king tides": {
+    "title": "Pacifica begins emergency construction of wave barrier ahead of king tides",
+    "link": "https://localnewsmatters.org/2026/12/12/pacifica-begins-emergency-construction-of-wave-barrier-ahead-of-king-tides/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-12T19:00:00.000Z",
+    "category": "development",
+    "importance": 4,
+    "reason": "San Mateo County coastal property protection project.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "around town christmas tree lane lights up again stanford housing under fire and a candidate already emerges": {
+    "title": "Around Town: Christmas Tree Lane lights up again, Stanford housing under fire, and a candidate (already) emerges",
+    "link": "https://www.paloaltoonline.com/community/2026/12/12/around-town-christmas-tree-lane-lights-up-again-stanford-housing-under-fire-and-a-candidate-already-emerges/",
+    "source": "Clay Lambert",
+    "published": "2026-12-12T17:13:29.000Z",
+    "category": "development",
+    "importance": 5,
+    "reason": "Stanford housing questions in Palo Alto.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "essex realty group announces record bensenville sale": {
+    "title": "Essex Realty Group Announces Record Bensenville Sale - Yield PRO",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBib21fLVhHb1lkc2VOTG1XWWlTYUljOExMOExoWHpvWkt0NTZkeTJlN2xMQkh0SU93OWdsQXFVdENZbFdRWEZUY0dlTTBMR3ZqSWc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T17:08:22.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Illinois broker release.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "northmarq secures 30m construction loan for 100 unit class a multifamily development in charlottesville virginia": {
+    "title": "Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia - Yield PRO",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuTDRhaVQ3Q2R0Y0NxT0daanVVRDhRci1CWHAtVG1ReGdUM2tKekxMNHI3Z2lrNzN2NjRWeVpEeTZxM0xtNkpsNXIza3FUNk15VUo1WG9GS1UwbDRvaS1ZNGpZcnU?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T17:00:15.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Virginia lender release.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "no ifs ands or butts santa cruz snuffs out filtered cigarette sales beginning jan 1": {
+    "title": "No ifs, ands or butts: Santa Cruz snuffs out filtered cigarette sales beginning Jan. 1",
+    "link": "https://localnewsmatters.org/2026/12/12/no-ifs-ands-or-butts-santa-cruz-snuffs-out-filtered-cigarette-sales-beginning-jan-1/",
+    "source": "Kathleen Kirkwood, Bay City News",
+    "published": "2026-12-12T17:00:00.000Z",
+    "category": "local_policy",
+    "importance": 0,
+    "reason": "Santa Cruz tobacco ban, not housing.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "san jose hospital s maternity care among best in the u s": {
+    "title": "San Jose hospital’s maternity care among best in the U.S.",
+    "link": "https://sanjosespotlight.com/san-jose-hospitals-maternity-care-among-best-in-the-u-s/",
+    "source": "Lorraine Gabbert",
+    "published": "2026-12-12T16:30:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Hospital ranking, no housing impact.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "essex three twelve brokers sale of six unit multifamily property in chicago s uptown neighborhood": {
+    "title": "Essex Three-Twelve Brokers Sale of Six-Unit Multifamily Property in Chicago’s Uptown Neighborhood - Yield PRO",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lUnk1R0QyWjNMZ2N3d2FzY21ZZ2NmbHJOaWtpNWZESjRLVVFZMTVjZ241VzJfd21ZM29FVkhQUVhPNHBnNVZwektrVWVNSUY2VWM0?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T16:08:16.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Chicago broker release.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "microflex breaks ground on 53 unit flex workspace at chelsea s 280 corridor": {
+    "title": "MicroFlex Breaks Ground On 53-Unit Flex Workspace At Chelsea's 280 Corridor - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXp2aEt0OHhNazk2SW1GWVRLQ2VFUHY2N3hkUl9oUU0xdUZTVXhES21DalhFRlVzYTRyODNzWmVjMVpwZFJLTjlFRE1OLWt2ZEZYX3g4c25HSGtLMVlabWJQQmtaSi1laGlKYzFSd3dqQnM5NGR5bG9Wc3daeVUwR3NaSFJpbjB3enBCNHR2dnpQZFU0b1N0c0VKd29wVVVrTlY2VFZhek4?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T15:45:06.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Out-of-area project.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "opinion it takes a community to cover palo alto": {
+    "title": "Opinion: It takes a community to cover Palo Alto",
+    "link": "https://www.paloaltoonline.com/guest-opinion/2026/12/12/opinion-it-takes-a-community-to-cover-palo-alto/",
+    "source": "Julie Makinen",
+    "published": "2026-12-12T15:39:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Opinion piece.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "new birth church launches free health fair in stonecrest georgia drawing overnight lines": {
+    "title": "New Birth Church Launches Free Health Fair in Stonecrest, Georgia, Drawing Overnight Lines - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXJWZ21OcDBlR3FMU2RqVGc1YV9uTi1HQVBkT0pMWDVaV3U0dWdaQzhTMi1xSzlKZktxMnZnckpnZkdmRGxLTnRKcWFrOTh5VWt3R19sSXM0TUh6dFU1WXIyR3hwak00bVZfQXBqYWVHcGxQd1NmX21DY1pObWtkam05YmJmVWpNUGd1d0JkTU5za19zeDRybQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T14:54:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "local college bound students get financial help from chi am circle": {
+    "title": "Local college-bound students get financial help from Chi Am Circle - The Mercury News",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGFRNDNGT0Q1UmdROTRTdm9RZ0FCc2RLS3ZpNldNZVFiVGN1UFh5cFZ2amppaEZvY0dEcG1MRTBjUGVYU29EZ0JySC1SeTNiZEYyMmpGa2t6V21lQnZrOTF4Y3lMeGR5Q192RHZwWmJOZ01vZEd2WDBRYXhIYm1LdVBpVlN6bG1sMXhBRVJTMk9LQnR1elZuVTJDX25GQ0w2MmNxY1VWRDhxQQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T14:46:07.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Scholarship news, not district decision.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "what sf needs to figure out before 49ers can return": {
+    "title": "What SF needs to figure out before 49ers can return - The San Francisco Standard",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcl9ZeUlZWGx2VHljS0tVY0swVGdrUWFJLXRlSUpBcjdoWjhQZEFicm1BM3h2MjNpc2dFeDZKUEdXU3gxaklwV0g1a1liZVUzTVNtS1cwVFJ1bWdBSDVzdXgtVGx1NGNVMW9FMmFqQXNxcUMxSGFLbW1aR0NFb2FLdQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T14:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Sports/stadium story.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "feds propose new boundaries for rockpile dry creek valley sonoma coast wine regions": {
+    "title": "Feds propose new boundaries for Rockpile, Dry Creek Valley, Sonoma Coast wine regions",
+    "link": "https://localnewsmatters.org/2026/12/12/feds-propose-new-boundaries-for-rockpile-dry-creek-valley-sonoma-coast-wine-regions/",
+    "source": "Roger Coryell, Bay City News",
+    "published": "2026-12-12T14:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Wine region boundaries.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "no hot water during wintertime is crazy daly city declares emergency as mobile park left without heat gas": {
+    "title": "‘No hot water during wintertime is crazy’: Daly City declares emergency as mobile park left without heat, gas - The Mercury News",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWld4enVYdmFUXzFTaGNFa3FtMEFSaS1wNnQwczFBN2tvekJwNVNDQmg5TlpFZUMxQ2ZBeDJCRTB4Zmw0cXk2dXRDcmxFYUVRMHNwWE11MERSV1Q4aFIzaTVsbWZTXzZuOWZjWEMyMHVCWTZsODNkczM4LWs4MFFXNURLcndGNXFmaEtvYlMwTWxkcG0zdUxvU0JhSmJWcDVyVjBWelF3WVR6WUpweHpSbl9kSG11NGJGbjUtQ3l1UUlPNW13cWVBWTlhZFBYd0Eta2JRQmNLZk9RZVlUZFE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T13:30:02.000Z",
+    "category": "local_policy",
+    "importance": 3,
+    "reason": "San Mateo County mobile park emergency.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "san mateo county home prices rise as single family supply tightens": {
+    "title": "San Mateo County home prices rise as single-family supply tightens - San Mateo Daily Journal",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeHZ3M3BQUHIyOEdvQmVHazF5WXBLRTl6MFgwV2tyQmR1a0xBekJIaXFFX0xuc2dLRll5ZnlraFZwMm9hdkJPUW5EYlNKSkF0STN3YW5jSXllTDNZYnF1SHBBVkxKaVY0QUZYZHFqem9NWVEtR2V0V01GdmRLZFFrTXZYX3RKTGNZUXV1bDJURlRRWmtkQTFpMEpnX2hpUHU5VlpDVGIxVEhyV3hDd1oyXy05SHZOeTdlU0JnU0JVSnZkNzVtT05ubUVPWlFhdVVVank4MEMzVGlNQ0hFRnVTb0p5Z3JxR25wSjN4ajRnVQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T13:00:00.000Z",
+    "category": "market",
+    "importance": 8,
+    "reason": "San Mateo County home price data.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "st petersburg lions club rebuilds treasure island clubhouse": {
+    "title": "St. Petersburg Lions Club Rebuilds Treasure Island Clubhouse - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnNjRlhGZGRma0hyazB5cTlxZ1BvajRqa0Y2YVZMX3gxNWM3eWtINW9zNC1SUEJ0VWwyUEcyVEZ0VllKeWgxMlFxRjNpRFFIR01kUGdKNVFPbWpTOFNDTDBzb2hObXZybWJ3SGl2NHdUb3BEdzZYWl81YzIwN2I2bzcxdW4yVlBZUV9rMHN0SkRobnZPMk5KdkdLMmc5WmVNS1FCY2xLVndhU1E2WXVF?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T12:55:06.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Florida news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "georgia homeowners association registration law takes effect jan 1 2027": {
+    "title": "Georgia Homeowners' Association Registration Law Takes Effect Jan. 1, 2027 - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmNid0QtbmRFcTI5akVHRkRDVEQ1RHZIZkN0NkUwZHRUTktmNEFvYUlkd2dvc25uZG1fRXpoZzlLQ1d5MzlNRjFweTZuWm5JS0xhVFdVem9yRmh6NERlMllZWGdkdmhDX2I4SVU4Z3VHYnlubzVPZUgxdGg2dVFncTlESWg?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T10:35:00.000Z",
+    "category": "law",
+    "importance": 0,
+    "reason": "Georgia HOA law.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "georgia hoa rules are changing jan 1 what homeowners should know": {
+    "title": "Georgia HOA rules are changing Jan. 1. What homeowners should know - Savannah Morning News",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNalRYXzFZcWQ4Q0NScWplN1FxOVV4NW9mMjVxX3Y1WjJPUHlhZVRIS1dLSURNYldPUGQ0WjFOMmQ4Q0hLVlRLY3JPZmVDMVFCN3RfRTBteW1KaERlNW5ac3haUUxGXy1rZ3pLdkdpS1h0RWhYUHBWSncxZ0RYd2hzZkZDN2J0c1FkdlZFTXUzNnBJWWdZS2RELUJtdWxfeU1Ma0ZLTDlMX09OM3VZTlBCYURYN1JnUFlVSUJtbQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T10:04:00.000Z",
+    "category": "law",
+    "importance": 0,
+    "reason": "Georgia HOA law.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "permission sought to create five bedroom hmo in portadown": {
+    "title": "Permission sought to create five-bedroom HMO in Portadown - Armagh I",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3M1ejEyR05hbkNZNFFkM2d0MEpuQmZWT0VhRTFLTElGcGxNbTl4bG1sT05RT1dJVDk4OUpsN0FwMmVLWHl4azJBelFqVHdTbW5mbXZmY0dESE5rdFcxRU42bHJDWnJmTGhpTW1qam54bWNld1ktaXhZM1NDekI1cmZoNVNKVm1IdXJFOHNoSVAyUUNlbllUb3JvdHM5cHdPcmNMQTRTYw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T08:33:09.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Northern Ireland news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "more than 100 georgia army national guard members reunite with families in warner robins": {
+    "title": "More Than 100 Georgia Army National Guard Members Reunite With Families in Warner Robins - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1BIR3ZWZ2djOXpPV1BZSFp5UkNLQ043SFhWX3NMc3JrcThnUFBCSzE0MlFhOGRUWFoyU2k5XzhGaXJ4SnpmNTU0V2NpX25pUHVXeElBazdJU003SUZ4aEtSS2ZiV3BzOTk4SVpLZFUxbjlxVmhRTS1jaC1obDVTcWVlRXVseWZQdnFoV0RfYURzMlJFUG5FWS1NQUsxSk5GUW1aRnRn?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T05:25:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "suwanee church raises more than 50 000 for injured woman after cozumel moped crash": {
+    "title": "Suwanee Church Raises More Than $50,000 for Injured Woman After Cozumel Moped Crash - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX25JRG1ldjdPcGgtbmZDRV90UFRiS0diZzA3Snh4RkFoTERDbVZuZ0g4VkJ6b0FscGt1VzBGVkxWQ1loMzZoUFBOTnV3VDBIdFJBN2JCcTVYOG1FZjMxMHY0RjZKbUtudndRX2lfRi10elRTREJlcEJOVzNMXzlOWTg5ajAtLVdpMWw5bVptTFlPYUhT?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T03:54:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "brenau university recognizes 181 graduates at gainesville commencement including first psy d class": {
+    "title": "Brenau University Recognizes 181 Graduates at Gainesville Commencement, Including First Psy.D. Class - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaEw5Q3UxalBoQXZrOGRVNTNzTUJWSWRNcVhoR0RpLURRYnN3bEdOSDMtdHRETG04RDhjb3dYdTdiejlPYURRRmNiS0JGbmtGWGIzMTAxb0c5dnJCOXV4TXZocFh5eXhrUnBNdVhBV1pkMlVZQnhrT195UTl6cFowcFh2bDREdF91MW1MSTNGUElKQ0x5U1FoTVZCWnk3UnhOTXM0?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T00:35:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "augusta man arrested in pursuit following october homicide investigation": {
+    "title": "Augusta Man Arrested in Pursuit Following October Homicide Investigation - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3M4eXBKZXhBbXVmRW9MSDF2cVRETjhEUXcwbk5BLTRXTjZPTEEtdTQ5eW82OUxuSVlhS2d0WFlKa3ZyemEyZkN4QjVYT3hVNURVNW93QUt0U29xVkNGTUxOYUhfbU01bHhmc2ZrcDVsNVpmYmltTERwbzRBQzhCV25QMl9lZjNzNkZyTlFCLUtHdHps?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T00:15:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia crime.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "warner robins police to read digital driver s licenses under georgia law by 2027": {
+    "title": "Warner Robins Police to Read Digital Driver's Licenses Under Georgia Law by 2027 - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaUIxMDF4bTJsRHZFUFBjZndvVk5kVzBLVnZLRjlZd1dVNXV5cDlROUE5R1V6c2pGWVlUd2stRE9kakdNeG02ZVNjN0NJbG5YMHJFZ0wzMzlLLTlQb2JkMXlieVR1aVhnNEJUMFEzNzViU0stU1R1YzF6Y0tUUFdQUUp0ZGJNMzhhVElSSGxMZmxYQTFPSktLZU9FR2Q1T2t0czVIU0pn?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T00:05:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia law.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "mitsubishi power breaks ground on 22 acre houston training hub eyes doubled workforce": {
+    "title": "Mitsubishi Power Breaks Ground on 22-Acre Houston Training Hub, Eyes Doubled Workforce - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX21mTzltUzAtY2JMTExGU3p4VzhRVkpNTDdBTFV0dnY3VWxvUXlyZFJYekdNbEZTSkZma05DWTA2eUxrTFpVREhZcGk5N1A2cVZwWjV1Yi1zQ0FuV2J5S3Y1bjF2b2lDVVU4NE1UcElsWUVQajZjSUxUd3N3OVZXZm5FOHNlRFVrMThVYUNzUHU4djk0elgwMWg0WTBiVjVGYXF6THZUcGlHdGZtOEI5aExDOG8tQQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T23:50:05.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Houston project.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "atlanta city council to consider 700 000 payment to live nation for peach drop return": {
+    "title": "Atlanta City Council to Consider $700,000 Payment to Live Nation for Peach Drop Return - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmVmSmxKaWdjQzZ6dkZXa1RPRUwwNHFqSXpoTDc4azE4YXRUdHUxcV9md1lPOFFwcXNIankzM0VfSXBMUHZqUEw4dVpfMjVTalVpNl9TWF94akQ2cWw3dXJhSnBac29RUTQzOXZ0NjFEMnZGRHdIZm40a3BIYUJEWUN5cEkyVmpzMWRvckFGT25YMVdYUGthVnVyTktXbDhZ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T23:48:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Atlanta news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "two trash traps in albany waterways have collected more than 70 pounds of litter": {
+    "title": "Two Trash Traps in Albany Waterways Have Collected More Than 70 Pounds of Litter - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUh0OEJYR3g2bk0zTEVhbGVLaWtKU1JGSXhuS3NwRFRMdVl6RGdlcFppcVB6TndqRGlqNjlfX3FCSXNPSlZOMUJTMzNBUkQxdm5PVEZpX09CeWVpRFY3SFpIT0pZa2d5UmR4S09jTTQzRUtoNHQxTGttdDFCbmRuRDlZYkVqLXpGU0dqLXpYcVZldGE3UkYxbmZHWkJkQQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T22:39:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Georgia news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "mastodon flies superfan tom evrard to atlanta for his 100th show": {
+    "title": "Mastodon Flies Superfan Tom Evrard to Atlanta for His 100th Show - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzZVVm5VZEM4cjNid014RkRZOFpTVWxCdllub08xMWxmUm9NRjRTM3RCU1dYbnJyZ1pJcUFTN0JteW15c0hTWGRLVDZQX253d1AxTTNHMDVrMzE4X09hemh5ZENoRUlXRzN2Z3dYR3AyN3cydmVJYVVWRG5mSE9BemNXRHUta01Q?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T22:38:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Entertainment.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "workers prefer cash bonuses over holiday parties monster report finds": {
+    "title": "Workers Prefer Cash Bonuses Over Holiday Parties, Monster Report Finds - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRl9WeG9zc2hUN1pyMnJkZnpWcERwVmFZQ2JlcE8xb3FSS2JRSDJHcVBZMUEtOGFCbFUwbGlhWEtQQlF2Qk51NmZKaktBNVNfeUdPYVlTOUp4SGRFZTFWVE9YNmxwcGROUHc5cmxZWHF4TVpVOTJmTF9seE1sc1NVbHpXMnBVN05TWVZ1alVvOA?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T22:36:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "National workplace survey.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "jalen rose breaks ground on new school seeks 25m": {
+    "title": "Jalen Rose breaks ground on new school, seeks $25M - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNEE1THVhSXpMTU5tTFdLcjFsekJzN3UyY3hLdk93QVlrY0lCZUtMaTlGRGVqb2U5dUlZSmxSNEhIRFlONnk4SGpqUXNrUE1MdVFCTGxhWURCaHdGTEVpT0ZGSnFIQVZfc2lkSVpDMUFfTlFMY0NTWFV6ZXhBOGVlc29FMjk0bWRIeVRMbmEyamFpbW81UkJqWmtwc2N4Z2puU0VybEFvNGZwTEE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T20:22:44.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Out-of-area school.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "san francisco is getting a new holocaust museum": {
+    "title": "San Francisco is getting a new Holocaust museum - The Business Journals",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTctd2hGdmpGaEI0UGt2QnJ1QkpLT3I1Vm1zcTctVjB0SVNzNjBXSWR6UGxZZkw0R2VZZS1TT2I5M1NteTV6aS1sN1BOWFZxOFluV2pXbm02RnBsWFVXOUZ3anlPV2tPNVZ0SlpUQWdJSWdQbnotUGtSc2hsMUxIS2NWcGpGQ1I4Q3g2OXREU3BfUklWY0JMTGZ2UkNLbkRNNnhGajhTRXRRWXB4ZVFv?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T17:50:00.000Z",
+    "category": "development",
+    "importance": 3,
+    "reason": "New SF museum, minor project.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "tren maya fuels irregular quarry expansion in yucat n sparking fear in maya towns": {
+    "title": "Tren Maya Fuels Irregular Quarry Expansion in Yucatán, Sparking Fear in Maya Towns - The Yucatan Times",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRXpIUXlkSlZlaWJvR3BHN0xkSzBPUEI5aHZ1alJNSVR5Ny1MV3ktTEdLbVhTdm9HTGN4eVNXOVVBeTl4UThlelQ2VVY0dlc3TFdpcTlGRndtY2NaQlFtdi1uc0s1ZWdudU9VM3VYbk13SV9sSzdhSHNQcURyamxTblNFb2tyRUtuMEE0SlVucmRSdTRvcURrMG5BdmVyZjhTVHVaVnYxQnM3WDUtMGNtcDN5SEc2c1E2cWc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T12:10:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Mexico news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "49ers debut the build episode 1 return to form": {
+    "title": "49ers Debut ‘The Build,’ Episode 1: Return to Form - 49ers Webzone",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWRFN3I4bTJJcXZfT1pCOWRCNjVGT3pxZFVvbjJ3UC1OSThaMEM5dFFhUlRmWGtZaUs0cC1PVTdJWlRNblQ1RjJBVFQzUEhvOFJTSmYtbWN5enJxZjYwaC03TzlFSjRLSGlDOERPcGNRRmF1a2xfQldlQUhZWlZrXy1xbHA?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T12:01:01.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Sports.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "mark wahlberg linked to record 59 5 million deal for james bond inspired florida megamansion": {
+    "title": "Mark Wahlberg Linked to Record $59.5 Million Deal for James Bond-Inspired Florida Megamansion - Mansion Global",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcnQ1eDBxSGN0THpJbi1MSG9SS1czVnpuQ0Zlc3NDdTFreG9fU2FiZWRmQmF1Rmo4NllKWVBpMGFBNFhkXzBDdHVWZEhQd0JscG1hTmZaVmlSVGlDYzRobkl1cGtubk9Yb05TV1RWUXVUam0wT1BNcVZUS0xXb05fckRIYjRJR3RPTmFEMjJNNEl1OFZuTG9QaHNHMHc0eVJqYnlCOHEtOHY2MV80RDlzZS04NXZMa0VSRUpjaXBxbEgwd3h5S05hQkxDcDR6QnIyakxvWXhfc9IB3AFBVV95cUxPT0EwTXBZSGozTUs2QzU0SGJ4ME5HaGg2aVZ1WDNjTUc1cHphWVdPejQycnNEN0t5WUJfQkY2MDBIckhvb05HdzRJSE9CSHJWbHdqRFFKNTY0NlNrbUI1dEE3SW1RRGJUbkNUbzJpMHFjQ01ONjBhb3dVUm9OaTZaSzlfanlLUmJpd2cwQm1kOGxSQUFFemhhbm5zYnVNbnpyR2tFVVctVE5wVFB0UHVTSGdrZmp5V3pCd0xrVGtKS2tDaE1VVncwZ0kzcDRreUFIRWQ1MVFmQklZU1lP?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T22:33:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Celebrity home sale.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "dougherty valley boys basketball team suspended amid hazing investigation": {
+    "title": "Dougherty Valley boys basketball team suspended amid hazing investigation - The Mercury News",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQk5DbGE2d21Zc192cVBzWnF0c1dpMnphQ0FnMTI3V3RIdDktX3RzNUhMOVNhNmx2OFUxTFM3c0tZZ1l4UU1jbllSRy1ydVFaQ3RUU1BvOVpRcFZhRmhibmIxdDk5WDBkZGt0VW9fRmZqWXRfYzBkbXlMUGN4VV9UWFR5MHFPc2pSeG1GaFpINXJSeUpo?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T21:44:35.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "School sports discipline, not district decision.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "maison d or breaks ground in west palm beach from 5 7m": {
+    "title": "Maison d'Or breaks ground in West Palm Beach, from $5.7M - Haute Living",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPblFYS3pvcDVGLU9ua3dLVG1HRmtOcU5JUkROT1BVanRTR2tIMkdOaU9Ua1h3ejlwYlI1WFowcm1hM2JHMkdaZXdtYUlWRUZwUGRxWUNoeU1nT0hqdFltYmhwY25rbE0wRnlERnVNM0lWZjlnUjlmeDJJZGRFdWc0eElueGU?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T21:34:04.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Florida project.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "federal flood insurance extended to march 19 2027 what flood zone home buyers should know": {
+    "title": "Federal Flood Insurance Extended to March 19, 2027. What Flood-Zone Home Buyers Should Know - The Mortgage Reports",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2NTcUpETDk2Y2VTX2tudW9OVlZCRzdNcXpkMFUtdXVIN2dkXzdOdEpGYk1XYUN1WWlaRkVTbURncVdYaFQtSXhoNGdFTW1lN0JNV2RmZFotd01TZlpaLTJCMnowc0xyZTkzWkRuOWxDYVZpbU5ZUThzcGh6SVhhRmROcEw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T18:30:01.000Z",
+    "category": "law",
+    "importance": 4,
+    "reason": "NFIP extension affects flood-zone buyers nationally.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "five star running back kevin hartsfield commits to georgia for 2028 class": {
+    "title": "Five-Star Running Back Kevin Hartsfield Commits to Georgia for 2028 Class - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWRPTnVLSTNNLVRMRHI5R2VJY1pDVkpySVJsN1VjZ1Z3UEJ1R29CRm41SFQ5X3AtZnVxWnVyVTdUaUM0V1BhZUxnQUhvV3RXQks4UDZ5LUJZVzczYzhNcklPX2tnYjk2RVpzVmZhMkJXR0F1dU5pY29fZEx0RFVZVTdWODFWZTJpbXVhNGJOTQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T20:56:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Sports.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "santa no not this red coated man stuck up a chimney": {
+    "title": "Santa? No, not this red-coated man stuck up a chimney - CTV News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVZES3FBN2dCaVA0UkNsTEVxMEF0U0FSZDJfRHFlalVQQlBSd1oycnZZSFBDY3pVaWtfaEhqOWFOd2RRbHFZS282a0JOS21POW1iQzZ5RC1DR0pMU3lmVnhQY3NFR3U3MzdDQlJFdG83YVJNU0ZiN0gwd0E4bkJOZGZidUliam5tOVBwRzJHUUJBaE0?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T19:52:42.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Odd news.",
+    "firstSeen": "2026-12-13T05:45:35.277Z",
     "covered": false
   }
 }
