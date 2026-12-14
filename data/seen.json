@@ -41016,7 +41016,7 @@
     "importance": 8,
     "reason": "New tax change affects solar homeowners.",
     "firstSeen": "2026-12-09T01:02:48.864Z",
-    "covered": false
+    "covered": "2026-12-14T05:24:52.929Z"
   },
   "santa clarita senior center wins caregiving award": {
     "title": "Santa Clarita Senior Center Wins Caregiving Award - Wisevoter",
@@ -41258,7 +41258,7 @@
     "importance": 9,
     "reason": "California ended the rooftop solar property tax exclusion.",
     "firstSeen": "2026-12-09T01:02:48.864Z",
-    "covered": false
+    "covered": "2026-12-14T05:24:52.929Z"
   },
   "parents seek court order to remove gemini ai from google s educational products": {
     "title": "Parents seek court order to remove Gemini AI from Google’s educational products",
@@ -45086,7 +45086,7 @@
     "importance": 6,
     "reason": "SF lowers commercial transfer tax.",
     "firstSeen": "2026-12-12T07:19:03.990Z",
-    "covered": false
+    "covered": "2026-12-14T05:24:52.929Z"
   },
   "san jose s new data center rules bring higher costs greater certainty": {
     "title": "San Jose's new data center rules bring higher costs, greater certainty - The Business Journals",
@@ -45867,6 +45867,479 @@
     "importance": 0,
     "reason": "Odd news.",
     "firstSeen": "2026-12-13T05:45:35.277Z",
+    "covered": false
+  },
+  "why the fair act could mean trouble for new jersey landlords": {
+    "title": "Why the FAIR Act could mean trouble for New Jersey landlords - NJBIZ",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rZjdoZ2hVWGk2ZnBaY1NWR0VJZkhUV2w3UjJkOEpGMU5kUm1tZDg2M0twLUg4al9paElHa2FfUjFmdU5Gb0thUWdYeThPc1ZUa0ZVRGpQZHJpNWFJRDVOTV9qZWxUVXZhZW1WYmloVlQycFE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-14T05:07:41.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "New Jersey landlord law, no Bay Area effect.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "65 year old woman dies in police custody while being transported from solano county jail to hospital": {
+    "title": "65-year-old woman dies in police custody while being transported from Solano County Jail to hospital",
+    "link": "https://localnewsmatters.org/2026/12/13/65-year-old-woman-dies-in-police-custody-while-being-transported-from-solano-county-jail-to-hospital/",
+    "source": "Thomas Hughes, Bay City News",
+    "published": "2026-12-14T04:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime/custody news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "lghs alumni mourned following fatal crash in nevada": {
+    "title": "LGHS alumni mourned following fatal crash in Nevada - Los Gatan",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFJDTjhhQ21zTUZnY09YVFROVXpvSlQ4VE9CN29kWFlYWHFKWVBtMkhMSEFuYnp4ZWpSal9XTUp5eEVvZ3BJN2Zza1BMR2stemV5Ui1xSVdBNHl6R1hIaUszODlhWFo5YTVRdHRJSko3ZzVwYm1EQU1BdUM1TW5UdHRTQWo?oc=5",
+    "source": "Google News",
+    "published": "2026-12-14T03:35:47.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Obituary/crash news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "t t supermarket to anchor warner center in 2027": {
+    "title": "T&T Supermarket To Anchor Warner Center In 2027 - Bisnow",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMWxfRjQtRGQzVXhvLXNVdjRlSGJFdEE5MEdub1hhUVRvSWxTTFlpT1FmNFQ3RW5SRnRWR3c1VURjUDZwbTFvVTJ6cEMxQlNWQVN0S0NQSjFSbDBMZU5aQUZIc3JEaHhrenhteGdoa3hlWFlUYW9rQlBIVTFYeFhqamhRdkoyUTdFV3I0SDIyUGJVVlhpdGN6R0QxV1F6dlM1amwtQUs1aS1nUXpaOV9Pd21mSWNkTGowcXc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-14T03:29:22.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Southern California retail project.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "caltrain seeks people to serve on bicycle and active transportation advisory committee": {
+    "title": "Caltrain seeks people to serve on Bicycle and Active Transportation Advisory Committee",
+    "link": "https://localnewsmatters.org/2026/12/13/caltrain-seeks-people-to-serve-on-bicycle-and-active-transportation-advisory-committee/",
+    "source": "Dan McMenamin, Bay City News",
+    "published": "2026-12-14T02:00:00.000Z",
+    "category": "local_policy",
+    "importance": 3,
+    "reason": "Minor Caltrain committee recruitment.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "california lets decades old solar tax break expire after extension stalls without a vote": {
+    "title": "California lets decades-old solar tax break expire after extension stalls without a vote - The Cool Down",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1RGUHV0emhPUXZ0N3BzbksweTBvTW5TZmlLZU1yY3hvT1RMdXBUbWpoMEoyWFNQa0hzQXhwcXVzTk5UUEw1cFNDYjBhODdpWF90WlRUMlR0dzFCYldyNGYwSHVWWC1VbUcxbERRbmdxaEE2RWN4NlBoM3RtOVNHbUY2eHBVaFp2WFZRN2puUQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-14T00:01:00.000Z",
+    "category": "property_tax",
+    "importance": 6,
+    "reason": "Expired state solar property tax exclusion affects Bay Area homeowners adding solar.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": "2026-12-14T05:24:52.929Z"
+  },
+  "cyberattacks at machine speed how ai is reshaping the threat to digital security": {
+    "title": "Cyberattacks at machine speed: How AI is reshaping the threat to digital security",
+    "link": "https://localnewsmatters.org/2026/12/13/cyberattacks-at-machine-speed-how-ai-is-reshaping-the-threat-to-digital-security/",
+    "source": "Ahmed M. Hamza, for The Conversation",
+    "published": "2026-12-14T00:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "National cybersecurity news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "citrus county schools closed monday ahead of approaching storms district says": {
+    "title": "Citrus County schools closed Monday ahead of approaching storms, district says - FOX 13 Tampa Bay",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWXMyMWJkQzBHOWd0a1c3Y0tpcVp3X0p5QUxRVUQzdFFhN3Z0bjRfcHNHRHlETVFRLVlOSi1DWS1hc2FEdEF4RGxkU01BY1p0SUNjUGcwbjAxaFhnR2hRWEVkZkpwcl9DN29JYkhiYWNsN0dldTRXOWk4WkJvYUJVMTNzRVY4SFV60gGOAUFVX3lxTE9hZjFTSlZfMG43cU1TMElPNGk1NUZUVEZXSnBUYkt1aVdPbjctX3RVc1N3c0RzemRxMlBiRmNsVnZQbUkxYWxvUU92Z2NBenVoRFhpMF9RUHAyZUZEWHBrdnA3S01ndzBiTS1jemdrdURtVVlzMWRuVDlBZlZ0MVNPeUJfYW1JbVdwcXlzNGc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T22:48:29.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Florida school weather closures.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "severe weather disrupts tampa bay area schools prompting closures cancellations early dismissals": {
+    "title": "Severe weather disrupts Tampa Bay area schools, prompting closures, cancellations, early dismissals - wtsp.com",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbk1ZZzhjc1NDMmpfRm50RzVQajlfQjM2N1pCcG5KMENuY1R1WnVVUnNicG9zQkR3SFJyVlJoTk9xMkhZTzF3WENoQWVzOGR3TnRuVDJGY09vS0o5T0JSQldGUS1OS3FycDBOYk5OY3RvaWNUTlJmVjV1S1M4YlpOa2R0U2Y0UlJhc2RIUzlKd2tzOUNGbXNXRlFqdEstdEdMRXRQMzh4UU9PUXRKelZkZDhXMUdfYWVtQnJQYnBCdjNyQlVRMy1kTDZObG53X1NjQi1iWlBmWTdlQnFqOU0ySXpvekdrNFh5ZlVKYUdnLTA2dw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T22:42:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Florida school weather closures.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "tampa bay schools announce closures early dismissals and canceled activities ahead of monday s storms": {
+    "title": "Tampa Bay schools announce closures, early dismissals and canceled activities ahead of Monday's storms - Tampa Bay 28",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSThPVFhYMkxOcmhFUjVvWFk0b3ZfeDNLb3VHbDV5Tm1iZlpoajVsYXpUME05ajVhaFc2THJ4WVdEYUFNQkwyQkE0aHpNeDIxTU90Zk94VG5EcTRIeGk5RHd6OEswQU16bGJCbHN3cDhtaDFyOFRGVkZPd00td3pDTkZqZFA2QXFUTFRFZGpHbkd2cGZuVXBvTGQ0SWJlWXRsaGExMXVXMUVqMnFNZkdpSk53?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T22:20:36.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Florida school weather closures.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "sacramento man gets 8 years in prison for stalking monterey county deputy": {
+    "title": "Sacramento man gets 8 years in prison for stalking Monterey County deputy",
+    "link": "https://localnewsmatters.org/2026/12/13/sacramento-man-gets-8-years-in-prison-for-stalking-monterey-county-deputy/",
+    "source": "Gabe Agcaoili, Bay City News",
+    "published": "2026-12-13T22:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "man arrested for allegedly robbing 91 year old woman at gas station in san mateo county": {
+    "title": "Man arrested for allegedly robbing 91-year-old woman at gas station in San Mateo County",
+    "link": "https://localnewsmatters.org/2026/12/13/man-arrested-for-allegedly-robbing-91-year-old-woman-at-gas-station-in-san-mateo-county/",
+    "source": "Gabe Agcaoili, Bay City News",
+    "published": "2026-12-13T21:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "utah ski town s home values jumped 45 leaving resort workers struggling to live near their jobs": {
+    "title": "Utah ski town's home values jumped 45%, leaving resort workers struggling to live near their jobs - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVpYUzhRdE9MUERaRms2ZXQxR3lQejJMRDFCeHRnSGxvYzZ0eVJlUkgzMlhrRlZHbnU4THJVMEsxSzVWSHJsQzFSM0dXanY3WU43STlILUE3ZDJJYXRLSUtCNGdTR3BxQjVOOUtkMmM3NG5GTG5EVzVlWlBCLTlFUFFRdjFjU0dlOHlYVE9ERGdTQQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T19:19:00.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "Utah housing market.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "20 year old sebastopol man arrested for alleged swatting call": {
+    "title": "20-year-old Sebastopol man arrested for alleged swatting call",
+    "link": "https://localnewsmatters.org/2026/12/13/20-year-old-sebastopol-man-arrested-for-alleged-swatting-call/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-13T19:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "terra 1789 secure 94m construction loan for 405 unit west palm beach multifamily development": {
+    "title": "Terra & 1789 Secure $94M Construction Loan for 405-Unit West Palm Beach Multifamily Development - Yield PRO",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YSGNkTERKZkZsLTZJYmVSQXd3bm1tdWFDQmlHb1FScVFSUlM4Y00yU0FWOU45UEJTaTQyaDJYRDFFSVZscE9NMEdWamNXZ05KOFo5SmVKaw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T17:05:55.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Florida development.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "sonoma county unveils 52 6m facility for public health lab and coroner s office": {
+    "title": "Sonoma County unveils $52.6M facility for public health lab and coroner’s office",
+    "link": "https://localnewsmatters.org/2026/12/13/sonoma-county-unveils-52-6m-facility-for-public-health-lab-and-coroners-office/",
+    "source": "Roger Coryell, Bay City News",
+    "published": "2026-12-13T17:00:00.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Sonoma County public facility, outside coverage area.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "bringing mental health services to the classroom": {
+    "title": "Bringing mental health services to the classroom",
+    "link": "https://www.paloaltoonline.com/express-newsletter-content/2026/12/13/bringing-mental-health-services-to-the-classroom/",
+    "source": "B. Sakura Cannestra",
+    "published": "2026-12-13T16:42:41.000Z",
+    "category": "schools",
+    "importance": 0,
+    "reason": "Feature on school mental health services, no district decision.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "trivia nights bring boon to south bay businesses": {
+    "title": "Trivia nights bring boon to South Bay businesses",
+    "link": "https://sanjosespotlight.com/trivia-nights-bring-boon-to-south-bay-businesses/",
+    "source": "Giovanni Albanese Jr.",
+    "published": "2026-12-13T16:30:20.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Local business feature.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "landmark properties looking to develop multifamily residential tower near university of texas": {
+    "title": "Landmark Properties Looking to Develop Multifamily Residential Tower Near University of Texas - Yield PRO",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UQXhvNUdDclFEZGpSS21mX19meEo1dHlnOTBsb19MempYOUJ4SjI1NUh5ckFVNF91ZkJJcDNtdmlLZWcwT2tYeUwtRmxXZmt5aVhhQm1yako1eTBBbTRB?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T16:17:11.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Texas development.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "alameda new mayor councilmembers to be sworn in at tuesday s meeting": {
+    "title": "Alameda new mayor, councilmembers to be sworn in at Tuesday’s meeting",
+    "link": "https://localnewsmatters.org/2026/12/13/alameda-new-mayor-councilmembers-to-be-sworn-in-at-tuesdays-meeting/",
+    "source": "Dan McMenamin, Bay City News",
+    "published": "2026-12-13T15:00:00.000Z",
+    "category": "local_policy",
+    "importance": 4,
+    "reason": "New Alameda city leadership sworn in.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "they said it parents persuade school district to back off": {
+    "title": "They said it: Parents persuade school district to back off - The Mercury News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0VTWmp0VHRqeW42UjJmcTg0YjRfXzU3aHRDSXhWZkZkem80d1ktMjAtdDlHZFRDTTZscjNGQVQ4NC1MdnFtdU9SanRUOG1LYUNCcjcxaTdIWXFsUlpUZVhobXlwY2ZvSFhZU09GdUtjX2tHNXRkdDM2a2dwSGNFLXdmYnUyakswcWVHNWRac29lZ0M3Z2tyVFMwdy1adw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T13:30:50.000Z",
+    "category": "schools",
+    "importance": 6,
+    "reason": "Bay Area school district reverses course after parent pushback.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "newsom appoints bay area residents to key state boards commissions": {
+    "title": "Newsom appoints Bay Area residents to key state boards, commissions",
+    "link": "https://localnewsmatters.org/2026/12/13/newsom-appoints-bay-area-residents-to-key-state-boards-commissions/",
+    "source": "Gabe Agcaoili, Bay City News",
+    "published": "2026-12-13T13:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "State board appointments.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "land for google s stalled san jose village generates 6 2 million a year in taxes": {
+    "title": "Land for Google’s stalled San Jose village generates $6.2 million a year in taxes - The Mercury News",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzZIYjEyWjFDWVh1QUtmZlhkLU5ieHE3N25JdndUejRvejZJUHd3SWlodXhfZFdlVU5PUGtwdnNkRHNubkxDZ19kTVAtSmRkV0d3VEpOTWFFUTBjRHJNT21HMW1DRXd0dWRKb3otdzh1eGo4WmZxY1VTRFlEM094ZG96Ti0xRUNMeFBTdw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T12:00:00.000Z",
+    "category": "development",
+    "importance": 7,
+    "reason": "Update on Google's stalled Downtown West San Jose project.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "congress clears path for bay area ridge trail to gain national scenic trail designation": {
+    "title": "Congress clears path for Bay Area Ridge Trail to gain national scenic trail designation",
+    "link": "https://localnewsmatters.org/2026/12/13/congress-clears-path-for-bay-area-ridge-trail-to-gain-national-scenic-trail-designation/",
+    "source": "Tanay Gokhale, Bay City News",
+    "published": "2026-12-13T11:00:00.000Z",
+    "category": "other",
+    "importance": 3,
+    "reason": "Bay Area Ridge Trail federal designation step.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "americans could do more to prevent flooding but we won t opinion": {
+    "title": "Americans could do more to prevent flooding, but we won't | Opinion - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV09NN19jaTc2UnlNQVhzakJjU2RjdlhHQlNtVXJISGtSeVZMNGZjOURjdHJvcUpKMGpIbDNyc0FRM2VtT2xCejRRX2dhMTdXdFBRRlM1SXRrWWFUNjBtSGo0c1NYbVpmaXV4Vlh2a2liRW1zaWhOQjRNQWVMcE52Uk1UNFY0MTc1M2dUN1Zqa3BUazN1T0JpUndnN1BMcDZ0SVdYMzREelJmcTA?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T10:30:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "National opinion piece.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "cupertino first openly gay man elected mayor as new council is installed": {
+    "title": "Cupertino: First Openly Gay Man Elected Mayor As New Council Is Installed - SFGATE",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1VGcWFYUml4NUlRT1FPWExSNUN0azdxcUZBVWd5MmdjQ2NOMFB5dE8waGtsQjF6V0hFX0xwUnZtSGl3ZkhzNEI2MDlua09EVDItdzVPakZPajdFOEo0SGJ2WXFXMl91VXVUeWYtSjBLOExKdURNWmoyWWMwUzl5alhnenM2Tmk4VGZjb0hnRlp6bXJlbzdkODEycmRXYW9wUXdVcE1hZw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-13T08:01:35.000Z",
+    "category": "local_policy",
+    "importance": 4,
+    "reason": "New Cupertino council installed.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "the niners belong in san francisco inside city hall s pitch for a new 49ers training complex": {
+    "title": "'The Niners Belong in San Francisco': Inside City Hall’s Pitch for a New 49ers Training Complex - roundtable.io",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVzBTeWZCQ05FczdzMllYMzBnYnlhVzlhRlBxQVFFMjVkMEZESVlsU1BOSHJsMW9RUFo4SlJkdVZIZnJYdFVQUDNZR0d4X2lxbjMyS1NONmpaZlQ3RUFHMFU5RS1PdEJMcExnWmhhT0U2NWxnLWhDWXI4djM1VXJiTHRndHVEVEJzbTY0bkZ3SzJXNlZ6bWRLbHlpQ2drM3pteFcxeTVUbkdfNnctd1puNEVPYlJrVklsZ2hLNXF5cTVTUGZ0dzVLWXYwSU55UHc1dEE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T13:29:12.000Z",
+    "category": "development",
+    "importance": 5,
+    "reason": "SF pitch for 49ers training complex.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "a san jose tech campus got as far as a parking garage could the 49ers practice there": {
+    "title": "A San Jose tech campus got as far as a parking garage. Could the 49ers practice there? - The Press Democrat",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWtnNlJxUTZtVGUtVWllNjZaZlRLMXBBTnZZMWpTSnpOclBWTzlrMF9xeWJScFhtZXFrc180RFNKTzlTSm13ODlINFB1NklZNEJFWV9maVNiNjVFY0NCN0lfN0l6YUFMVXVIUHM3dEszR2wxVlBFb1B3LUZWR2lsWEFjVEwtbl9vb0Vpa2FuZGVNUmNZM1VaQ1hKMVkxVVZJcHpxS3BtVjdrejl5Smc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-12T01:01:34.000Z",
+    "category": "development",
+    "importance": 6,
+    "reason": "Possible 49ers use of stalled San Jose tech campus site.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "void on arrival how new north carolina county board rules can sink a 2027 property tax appeal": {
+    "title": "Void on Arrival: How New North Carolina County Board Rules Can Sink a 2027 Property Tax Appeal - JD Supra",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2FBby15UWpJQ3EwM3FUOFFwLXhkNE1yVnRUQ2pSbVhidEZES3hjYUxrTU5KczViSG9jUkk3STB1aGZqTm1ZQWhOcXVBbWhiLXNVQkhUWU1vSm1TTEpWR3NxbnA0enliNDRjVUQ1QzhjdDFiWDFxdjRTMUNObW1GNDFXWnJzM3d6?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T23:27:02.000Z",
+    "category": "property_tax",
+    "importance": 0,
+    "reason": "North Carolina tax appeals.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "layoff tracker aligos alumis neumora make staff cuts in california massachusetts": {
+    "title": "Layoff Tracker: Aligos, Alumis, Neumora make staff cuts in California, Massachusetts - BioSpace",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+    "source": "Google News",
+    "published": "2026-12-11T08:00:00.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "Biotech layoffs, indirect.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "vacant unit tax": {
+    "title": "Vacant Unit Tax - City of Hamilton",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByV3I1LXRVQ2FjbDdocVRSbHdJeDljTUFJR29Db0hKYlRCeXBWMzNKVjd5X0F2UVk4VWVtVUxFdmRZOUFOVGNfTEF6RGFaeEJodzNkT2g0d0hiNG5VYzZEV2VmSHZtWGdJZkVHTEZHU3BnTEZlY0JFcTFrQkJWZw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T14:54:06.000Z",
+    "category": "property_tax",
+    "importance": 0,
+    "reason": "Canadian city tax.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "45 unit rv storage facility approved in mountain view county": {
+    "title": "45-unit RV storage facility approved in Mountain View County - The Albertan",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0JYNy1abXFmRWpsdXhYV3Ewem5VNV90SFhtaVM4MUpWdC1MWGp3aXhWMW42NncyaWUzb2JFc1hmVmRUV1MxcVRHdC1FRWhzYU9yeXlpZGRVaEZIYmNReHNQRFFYaDN1ejdWZWVJRDRhVkdLNFZXQmw4VVVoWUdCVUpXZHVHSmJqanFaV2c4N3FIUTBGbkpjWC1oakVPM3k3QjRiUFlrbXpGT3RybkpVQjk5bDRRZnRXWTR6QlN1R2s?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T14:29:00.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Alberta, not Mountain View CA.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "real estate transactions": {
+    "title": "Real Estate Transactions - The Mercury News",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGRnpCeVFZQVo2WXY1RDVHcTJ4cjRGMmM1WlMwQzh1elR2aGYwbjJZY0h5eWVVc2Q4TlVIUm9FSmdNY3VCbks3NlZ1WjRQZHB4UnRzTDJGUTVKMGtWNTNsTEFSSGJGazRw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T13:00:35.000Z",
+    "category": "market",
+    "importance": 5,
+    "reason": "Local real estate transaction listings.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "housing development approved despite overpopulation concerns": {
+    "title": "Housing development approved despite ‘overpopulation’ concerns - Yorkshire Post",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzVWRWNUT1NrQTdzaXVMUm1fd21uTzdRSGFicmQtYlhqV0JoR3c0cXFnSzB0YV9rYmhGLTF5NlVxUFlPSVBqcWZJZFRxVVpEckZfWDNEbkhEN1d1Y1VQS0J0ODVuaE9uejN0eW1pbVN6bnl5ZXNubmxwTThnN2MySHFORmY4OVNjcF9FUGtndVBEcldyYTZTSkF1SDRzMk5EM0wxbHFZdk9sZ0s4V2VSTTln?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T11:45:00.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "UK development.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "glendale commission recommends industrial zoning for 74 acre formation 303 site": {
+    "title": "Glendale commission recommends industrial zoning for 74-acre Formation 303 site - Citizen Portal AI",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWXF1akUxdDU4QTNNMF8zbS1sb3BmUHlMU2JTTFNvdjhvTWxHQ2RhYjVrRDgzU1FYQ3UybUo3QzFQVV9aR2FFV3FJTzByR1ViYzhyZkcwcVNqTzB5VXNwU2Nub1lqVy1ydlk4bGM1d1lqTE93UEUyQ0RtaldCTXpIQ0N5bWlpMDdlblI2NHh1c0d0ZG1wV29NdGI3RDJiZktGejRJTGtfWWVmN3JtcTdvVkFDZm9DaXcycmxnM1RIS1M0aVRfOTRzNnZQOTEtMmw5ZWtKM3Nrb0FtX25EeWVoS2VwOWdSRGszLW9N?oc=5",
+    "source": "Google News",
+    "published": "2026-12-10T08:00:00.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Glendale zoning, outside area.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "menlo park protesters fly balloon to height of 80 willow road skyscraper almost": {
+    "title": "Menlo Park protesters fly balloon to height of 80 Willow Road skyscraper (almost) - The Almanac",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNejI3T1BZR1lpNHdUOElaZlRQUUZ4QTRqTzBOV3cxckpZcUZBSVNEVlZFQ01peVowSkJFcGhVQ0o2MFpKY2ltYXk1cXFTOEZ5VTdkeFpqZlJUNG5jb0g5Vy1hMlhhUjlrUDdVdjdUT3A0UVM4WTFzcTFUcUUzRUpmN3diVVNEYlhuTnNNZUJEbUtyNGRhS2x5MEcyNmh5OXN1M1ljOVhDd3plNHl2M3NXNzNKYjRuUEh6cm5tYVZFR3pSN1NCTGxVcUdPTDRhemF2b3dmaDN3RTEwR1JSbV9tUEhPLWUzUFJHYzkzQUdn?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T23:26:02.000Z",
+    "category": "development",
+    "importance": 6,
+    "reason": "Opposition to proposed Menlo Park 80 Willow Road tower.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "guyana grants exxonmobil 80 percent stake in roraima oil block": {
+    "title": "Guyana Grants ExxonMobil 80 Percent Stake in Roraima Oil Block - cwibc.co.id",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uaHVtNk5uOGV5N1JvUFZJQXViVzNGV3F1YV9yYkNucENGenNmMzFucW5XNDRXaFlzaUd4ZHpoU0w5dndfQnUyejFkSzBpTjFKN21pRk92ci1wLTFLS2wtYUE4SzhqVEt3eGc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T22:50:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Foreign oil news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "property taxes": {
+    "title": "Property Taxes - City of Penticton",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YQ0RTVzJQUGM1XzBMYWVlV0MwUXR1R3RCTmE3QjFjV2tfVDA2c1BjRDk4ZFAzZEpoU2I2YlBIRTJVblpiblRWYm1scmIyalIyNTBOSXp2TmdBd0dHd2h1X2Vpcw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T19:10:55.000Z",
+    "category": "property_tax",
+    "importance": 0,
+    "reason": "Canadian city taxes.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "west burton demolishes four cooling towers for fusion project": {
+    "title": "West Burton Demolishes Four Cooling Towers for Fusion Project - cwibc.co.id",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TaUp0LXlVcm15S0RFQ1B5SmdyOXN2OGZ6cFhlOWY5WXJ4OHBOTXFiZWUxdjQ1SFF5SFJMSlhjc0V5dTNjdWNiOGRxdXhjQ1lUUHcydGxFcW1PRDd2SUhlNWtBQTBBaWVNQmMyLQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T18:33:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "UK energy project.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "texas leads locations where home prices are expected to fall in 2027": {
+    "title": "Texas leads locations where home prices are expected to fall in 2027 - PropertyCasualty360",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnBqYUpTaUk2aG9fZlF3NWdlOGRMMmtNTy1maDYwdFdWems2Z0FheVk3R3Bqc0wxM3F4VmZfb0NYMThaRDZqdXNTNGh6d0l5TXZaOExXeE9FN0hoM1Jac0ZLRlNsNWpGT2pVMlNQeEhBbXNSWl9QTHNJTW1SeHNFVmNrb1Vyc1BDTEtFWVJaeEwwUFgxbXhiWGJsOVRtY0VqVXB3dmJDclR4dmYwcjUwRmNR?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T18:12:59.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "National price forecast focused on Texas.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "longview council denies severance agreement after public debate over city manager": {
+    "title": "Longview council denies severance agreement after public debate over city manager - Citizen Portal AI",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjVoMU45WkY3RE4xMjNnWVNiUC1XcmVIb3djUHdIN3V3amVTLTd4aEVSOTItSXF3dFplUC03ZGJISTZwSkdCaFRCQ1JuU0pPUTFEX1BncVBidG0yM1pDazFZc18wSEJHdDZ4RzVObktUZk5xUlV3dm5QNzlWNVRRYWpjRTY2djA3bUZuMFhPa0pkQmt2bE9MZnVxamhEOE0ySzcxMWdyWURjOWxNcGZFN2habnBEVU1IeDR2M1k5LXpmdw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T08:00:00.000Z",
+    "category": "local_policy",
+    "importance": 0,
+    "reason": "Out-of-area council news.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "explaining changes to the state and local tax salt deduction": {
+    "title": "Explaining Changes to the State and Local Tax (SALT) Deduction - SmartAsset.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGFVS1g2bnJpSGVDYUdsTVhJUEpWVDRFUmRjOTFQWDdDRmtHdFE4MUNETmFNSnRndEM3bEtRSUVOQzF2ZzA4NGJBdVVaelRZOGJrNWFESWdpaXhiZmZoSU1uTFpMeTZVa2hkTzFjTnJfb2hrZ2NuQkdOMEx3SDQ2WUM0YWZSdEtKQTZ2bmRnMC1mUVFIUDY5Y0VLeUppdw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T08:00:00.000Z",
+    "category": "property_tax",
+    "importance": 4,
+    "reason": "SALT deduction changes matter to high-tax Bay Area homeowners.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
+    "covered": false
+  },
+  "states with property tax exemptions for veterans": {
+    "title": "States with Property Tax Exemptions for Veterans - The Military Wallet",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peEtNZk5EcjNWWlpQbXRHN1V1LXY0YnZtNkd4MDZCbS1Ca1ZmSjkyX0w1WDhsb25vN2NaZnVfZUhRcGdMZ19zNXZiVEQyM3l3d2czbmJGZ2JxNWxMTXZCMGpYOGtEeGNOZ1F5SHJRQ0lfNl9KekE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-09T08:00:00.000Z",
+    "category": "property_tax",
+    "importance": 0,
+    "reason": "Generic national veterans exemption roundup.",
+    "firstSeen": "2026-12-14T05:22:33.601Z",
     "covered": false
   }
 }
