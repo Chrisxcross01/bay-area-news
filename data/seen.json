@@ -46780,7 +46780,7 @@
     "importance": 8,
     "reason": "Zone 0 fire rules affect Bay Area homeowners.",
     "firstSeen": "2026-12-15T11:45:23.330Z",
-    "covered": false
+    "covered": "2026-12-20T18:59:53.195Z"
   },
   "san jose fire department mourns death of longtime fire captain edwin aghasian": {
     "title": "San Jose Fire Department mourns death of longtime fire captain Edwin Aghasian",
@@ -47044,7 +47044,7 @@
     "importance": 8,
     "reason": "CA rule on off-MLS listings affects sellers.",
     "firstSeen": "2026-12-15T11:45:23.331Z",
-    "covered": false
+    "covered": "2026-12-20T18:59:53.195Z"
   },
   "cushman wakefield arranges 97 1m in construction financing for mixed use project in alpharetta georgia": {
     "title": "Cushman & Wakefield Arranges $97.1M in Construction Financing for Mixed-Use Project in Alpharetta, Georgia - REBusinessOnline",
@@ -51895,7 +51895,7 @@
     "importance": 6,
     "reason": "CA Supreme Court affordable housing ruling.",
     "firstSeen": "2026-12-19T18:56:58.818Z",
-    "covered": false
+    "covered": "2026-12-20T18:59:53.195Z"
   },
   "mccall parks report cites 5 000 event participants and 2027 plans": {
     "title": "McCall parks report cites 5,000 event participants and 2027 plans - Citizen Portal AI",
@@ -51961,6 +51961,534 @@
     "importance": 3,
     "reason": "National mortgage data.",
     "firstSeen": "2026-12-19T18:56:58.818Z",
+    "covered": false
+  },
+  "san rafael marsh restoration sea level rise project approved": {
+    "title": "San Rafael marsh restoration, sea level rise project approved - Marin Independent Journal",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSURGYkZUcUYyWmRSV1RPemltZk5ZQ1V2SzhQdXM5anFMZ05mYy1DNXhZaVBVN2RLT2NXVFBtOGNFV0RERVY4eVotdkZ6V29ZSGVHYkRtM2JtREZ2RV82d3BKT0x2NGo2UHBSbE9zbXdubUFpNm1LaEpHejI2X2YtdFB2QnE4M1dEWkVLYWhXVWItWTMzMjNENkVLd08?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T18:12:17.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Marin environmental project, outside core coverage area.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "vallejo dui checkpoint stops 345 vehicles results in 2 arrests": {
+    "title": "Vallejo DUI checkpoint stops 345 vehicles, results in 2 arrests",
+    "link": "https://localnewsmatters.org/2026/12/20/vallejo-dui-checkpoint-stops-345-vehicles-results-in-2-arrests/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-20T18:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime/traffic news outside area.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "as bay area cities court the 49ers santa clara faces a dilemma how far should it go to keep them": {
+    "title": "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to keep them? - The Vacaville Reporter",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFdiNlVYY1NGMHZUNFFXdGZTSmZ3Mjh3dG1ENXNsakVyeEwwZzF1b1d6NWtZWW50SzZhbTk0dnM2czAxMWo4X1lGdk9YTWFweUY5YWpYZWpoTVF4dnlpNm55TUctRXV1ZFFuZkkzbVJYZlllVk5NVE9NYnpSNE82S0FOMUZvUUlCRktwUlJCWWZYU3FBOTA2cg?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T17:43:20.000Z",
+    "category": "development",
+    "importance": 6,
+    "reason": "Santa Clara debating how to keep 49ers stadium, major local development issue.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "5 cities where home prices fell the most this year": {
+    "title": "5 Cities Where Home Prices Fell the Most This Year - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmR0cTczQnc2bXJEM3Y5eVZTakZrTFlRSFo5QnZ4M0pVdHg2QkttdTZ0UTdZeklYS2h0LVBjNGtEOTdydURVemFIbDRacVV6RGdBZGFJUXN4SlJURG1GdjN5QTFBeHJEZHI1NkpfdmVMd2lUUkYzVW1nVlVyQmRaaG1EYV9mQ0hwTnpjUGVnNk1iazVEOXJqakdPdkdBc2FjaXlwTXhfanZVbGhobVJXU3RTQkI3NU1aNnBSWlRZNA?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T17:02:57.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "Generic national price listicle.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "marin county bolsters its flood defenses as potentially damaging holiday king tides loom": {
+    "title": "Marin County bolsters its flood defenses as potentially damaging holiday king tides loom",
+    "link": "https://localnewsmatters.org/2026/12/20/marin-county-bolsters-its-flood-defenses-as-potentially-damaging-holiday-king-tides-loom/",
+    "source": "Tanay Gokhale, Bay City News",
+    "published": "2026-12-20T17:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Marin flood prep, outside core area.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "hundreds of acres to be preserved in south county": {
+    "title": "Hundreds of acres to be preserved in South County",
+    "link": "https://sanjosespotlight.com/hundreds-of-acres-to-be-preserved-in-south-county/",
+    "source": "Giovanni Albanese Jr.",
+    "published": "2026-12-20T16:30:50.000Z",
+    "category": "development",
+    "importance": 4,
+    "reason": "South County open space preserved instead of quarry; small local land-use item.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "southern california homeowners discover a 100 court filing transferred their properties to a stranger s trust": {
+    "title": "Southern California homeowners discover a $100 court filing transferred their properties to a stranger's trust - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYThSSXFFaWVGdC1hcmE3VzNndC1za1lGRHZJVmNVUHcyVVluaG0wUGxFTFVEVkdfY0g5WUNCNHplOWc5cS1BSEpBQlJGeV9aZEZTZjNZSzRTU3NSajRBcFlWTmVHNjdlLTA4NWxMb3JpOV82MTROblhTR0psSTRhQnRDcEduZmFjenp0aHNXaHRxeVNKZzVmYWJHVEkzdWlVUHlaeEtNMWc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T16:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Southern California title fraud story.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "always a catch incoming state housing law to test bay area development": {
+    "title": "“Always a catch”: Incoming state housing law to test Bay Area development",
+    "link": "https://therealdeal.com/san-francisco/2026/12/20/will-ab-2074-unlock-development-in-bay-area-cities/",
+    "source": "Kennedy Zak",
+    "published": "2026-12-20T16:00:00.000Z",
+    "category": "law",
+    "importance": 8,
+    "reason": "New state transit-housing law taking effect next year affects Bay Area development.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": "2026-12-20T18:59:53.195Z"
+  },
+  "sfyimby year in review january 2026": {
+    "title": "SFYIMBY Year In Review: January 2026 - San Francisco YIMBY",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTcU01SktJTi15OVgxNE1HQkczN3lVTjVkb3FYay1tdTZMRTFKVlBXSHNMdnBzTTlZOGZlOHlWbS1UT0R5X0dtaHdNbmdQRmI1MS1TUFdaTVFaUGJKY2dlZ3BOWmtQbFVYS3lKWHF1Nkd1MjJvRlc0?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T15:00:20.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "SF year-in-review recap, no new news.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "1 hospitalized after blast levels sonoma county residential cabin 25 displaced": {
+    "title": "1 hospitalized after blast levels Sonoma County residential cabin; 25 displaced",
+    "link": "https://localnewsmatters.org/2026/12/20/1-hospitalized-after-blast-levels-sonoma-county-residential-cabin-25-displaced/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-20T15:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Sonoma accident news.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "starting jan 1 missouri s income limits for its senior property tax credit worth up to 1 550 will rise with inflation every year": {
+    "title": "Starting Jan. 1, Missouri's Income Limits for Its Senior Property Tax Credit, Worth Up to $1,550, Will Rise With Inflation Every Year - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVEtzZjlaQlNBUWtxdjhQM3FEc0pDX20td3pnd0xwS3dtMm5fR2M2RmdWamJ0azJ3blFaZHFzVV8wTl9YRWt0MUM0MmE0bjZUWFlVZ3BTX1ZUTW1pZFJaQzNMa2F3RlBJNG12QWtpX2otVUEwX0ZrWG8waTVpX3VGdzV4UVNFNmVMaVpUVWY5VmxQa3gyTG9uSzVaSmhaTXI1djVTOHRXR01EUWpBeV9MQzB5MG5sdXBNNGNjbW82LTR2NUVyLXM0RTN0VFh2T2JFZng5R0poSkdMNVczZXlPUHRQYWVlX2Y4eGs1alVoWGlQaGZOV2MtZ05UM3RVNEQtZ2U1QzVZc1BwM2dVc2JhRVRHbEt5VGNlb0NHTW9R?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T13:59:23.000Z",
+    "category": "property_tax",
+    "importance": 0,
+    "reason": "Missouri property tax credit.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "tsmc phoenix fab 5 groundbreaking 18 000 jobs planned": {
+    "title": "TSMC Phoenix Fab 5 Groundbreaking: 18,000 Jobs Planned - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGZzSmo2QVByMWNzSGhCSGx0dFV2aXEwNl91VlJZVE10dENocl9qZlBTMHhaUXpQOTY0QmQ5RW1POE1aM0VySmxGUWxfN1YtMnhMQlRnRm5mcEVKSzlBUlA3OW0yYmRBZEowQjJrOHJqMkhwMHFyeGViM1pIU3k2Nm02Q3E3dzNydlk4eTJBZjU?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T13:56:49.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Arizona project.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "sausalito city council members select new mayor and vice mayor for 2027": {
+    "title": "Sausalito City Council members select new mayor and vice mayor for 2027",
+    "link": "https://localnewsmatters.org/2026/12/20/sausalito-city-council-members-select-new-mayor-and-vice-mayor-for-2027/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-20T13:00:00.000Z",
+    "category": "local_policy",
+    "importance": 0,
+    "reason": "Sausalito mayor selection.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "a florist s rules for holiday tables low centerpieces cool rooms and ordering a day early": {
+    "title": "A florist’s rules for holiday tables: low centerpieces, cool rooms, and ordering a day early",
+    "link": "https://www.mv-voice.com/spotlight/2026/12/20/sf-florists-rules-for-holiday-tables/",
+    "source": "By Contributing writer",
+    "published": "2026-12-20T09:11:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Lifestyle content.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "san francisco flower studio expands daily delivery routes across the peninsula": {
+    "title": "San Francisco flower studio expands daily delivery routes across the Peninsula",
+    "link": "https://www.paloaltoonline.com/spotlight/2026/12/20/sf-flower-studio-expands-delivery-routes/",
+    "source": "By Contributing writer",
+    "published": "2026-12-20T09:10:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Vendor promotion.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "california protects abortion but what happens in round valley": {
+    "title": "California protects abortion. But what happens in Round Valley?",
+    "link": "https://localnewsmatters.org/2026/12/19/california-protects-abortion-but-what-happens-in-round-valley/",
+    "source": "Julia Genden",
+    "published": "2026-12-20T07:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Unrelated to housing.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "leaving the bay area for sacramento a relocation guide for remote workers": {
+    "title": "Leaving the Bay Area for Sacramento: A Relocation Guide for Remote Workers - Intelligent Living",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oTURsbFNGbDdHTnVfY3dXOUdmVV9wel83ZVlucWQtQjh5UWo1UFY3RUw0MFY1M01ieHdYMGkxQms2R1BrMEJlM1djVTByZVJMbndkNF9YMmM5ZUQ3U3F0M3IzNzZYYlBuWlNrMHFpRlFoaTJaQ1lUMlhR?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T06:07:33.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Relocation guide, not news.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "daly city mobile home park s gas restored after almost 3 weeks": {
+    "title": "Daly City mobile home park’s gas restored after almost 3 weeks",
+    "link": "https://localnewsmatters.org/2026/12/19/daly-city-mobile-home-parks-gas-restored-after-almost-3-weeks/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-20T06:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Utility outage in Daly City, not housing policy.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "mendocino supervisors honor haschak retiring elections chief bartolomie": {
+    "title": "Mendocino supervisors honor Haschak, retiring elections chief Bartolomie",
+    "link": "https://localnewsmatters.org/2026/12/19/mendocino-county-haschak-bartolomie-farewell/",
+    "source": "Roger Coryell, Bay City News",
+    "published": "2026-12-20T05:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Mendocino officials.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "dui checkpoint in san carlos screens 371 vehicles cites 19 drivers": {
+    "title": "DUI checkpoint in San Carlos screens 371 vehicles, cites 19 drivers",
+    "link": "https://localnewsmatters.org/2026/12/19/dui-checkpoint-in-san-carlos-screens-371-vehicles-cites-19-drivers/",
+    "source": "Nicole Tingson, Bay City News",
+    "published": "2026-12-20T04:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "DUI checkpoint.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "quake causes light shaking in southeast part of monterey county": {
+    "title": "Quake causes light shaking in southeast part of Monterey County",
+    "link": "https://localnewsmatters.org/2026/12/19/quake-causes-light-shaking-in-southeast-part-of-monterey-county/",
+    "source": "Thomas Hughes, Bay City News",
+    "published": "2026-12-20T03:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Minor quake far away.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "stay out of the water sheriff s office continues third day of search for carmel valley man": {
+    "title": "‘Stay out of the water’: Sheriff’s Office continues third day of search for Carmel Valley man",
+    "link": "https://localnewsmatters.org/2026/12/19/stay-out-of-the-water-sheriffs-office-continues-third-day-of-search-for-carmel-valley-man/",
+    "source": "Pete Young, Bay City News",
+    "published": "2026-12-20T02:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Search and rescue.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "elderly palo alto resident allegedly restrained in home by burglar": {
+    "title": "Elderly Palo Alto resident allegedly restrained in home by burglar",
+    "link": "https://www.paloaltoonline.com/police/2026/12/19/elderly-palo-alto-resident-allegedly-restrained-in-home-by-burglar/",
+    "source": "Bay City News Service",
+    "published": "2026-12-20T00:47:55.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Crime news.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "5 metro areas where the typical home value tops 1 million": {
+    "title": "5 Metro Areas Where the Typical Home Value Tops $1 Million - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaHNCTGFzRGlPck5mWmRaNU1TNmU2M2RYUER1X0xQdER4cHd1cnRGZGNGd05raTlYbU9Yb28xTFdfVkVWZ3VWQkdQajRNSTE1X2Mwb204cTZwd1NaSDI2MEZjbHM4Q05Yc3dMdmtNekVHbW5yLTYtMlphZ3hDeHZXXzNVcEJLZlpQYVJweEdMbGQyYUlCUDA5UTlvbm80ZjYyVUdRNnNKX1M5c3czSVFjMm16cm5VU0V4RVAzdnh0Yk1sUG9FeVpKeQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-20T00:01:54.000Z",
+    "category": "market",
+    "importance": 3,
+    "reason": "Million-dollar metro list likely includes Bay Area metros.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "city of calgary to demolish former greyhound bus terminal in downtown west end": {
+    "title": "City of Calgary to demolish former Greyhound bus terminal in downtown west end - Global News",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUtJTjVhd3licVdKYTlSWHFTbVVrNkpSMEVWMEJIakU5cHY3b2N1c1EyeC14Yl9EY29VN0F1empvYUUxVGlOQkhCTzVzV2NKUVlVN2lFTEJ6R2pNeGdiZ3c1bFdxNkpsNmdSWWc1LTF2R1lnN1N6Ylpua1ltWkVyWkFNcUw?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T22:36:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Calgary.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "dundee s randall oaks zoo master plan includes barn demolition proposal": {
+    "title": "Dundee's Randall Oaks Zoo Master Plan Includes Barn Demolition Proposal - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTJNZU0yZnJ6WWRiQ2FZOGp5M2tqenlNT0Rnank5dDBINEpiR2tOOW8tbXRwekR2TmtwbEpXMUtEa2pZNlhyXzcyX0tWT0hzMWsxSWtnSUZLNms0dEEzR28wMjVia0plWUdWQTZ6QjVDamlVajBfOHBUYTRqaUlLcUZpTmJYUHJobkZYUG5TcllMbEZyeFEzQkxwOEZaLTg3dW8w?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T18:59:40.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Illinois.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "wealthy spacex employees gobbling up california coastal properties and jacking up prices they re totally just changing the market": {
+    "title": "Wealthy SpaceX employees gobbling up California coastal properties and jacking up prices: ‘They’re totally just changing the market’ - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ2c1aktKM21PNEp3LXZ2dmROVk9hS1JwTUdJaGpuYkEwbU42VlhkNHBmX08xbmo5QnN1b0pVM1o3dlBUVVZUQVFjQXVqUHpTUWNTekpJTWxjeDR1a0hTZkNFZ3lnalFEY2x1NVBrTWtlXzl5WWxGUUlTQU5EbzluYWpnaE54WUdUanl1Z2c1cTI3XzBQVEh1UlRhT3FNTXZPN0NuOXlqUUlGQQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T16:30:00.000Z",
+    "category": "market",
+    "importance": 3,
+    "reason": "California coastal market trend, indirect Bay Area angle.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "mtsu s new 32 million graduate by hilton hotel breaks ground in murfreesboro in 2027": {
+    "title": "MTSU's New $32 Million Graduate By Hilton Hotel Breaks Ground In Murfreesboro In 2027 - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVFpDTWhNYVAtV2IzSHMySmh1R2QzRFRLTjg1NXZZenN6SXFYRkZMUnJWRHFfLTUzd1dMdzNjaEFZdklrWnhsWmdDWWFzNVU2UmpkZEYyVUg2TGNMQzhUbXhWeG8wUHI0aEJKaDJveFpNb240QmF0b2dPNGxQLTBBZk15NVZrUThnR2dTa0h1dGFwT3BKZUFCWGIzYlhqUlBMUUtNTE5tVjdFRTJROE1hcjZrbFU?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T15:56:54.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Tennessee.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "hillwood breaks ground on 1m square foot baytown warehouse near port": {
+    "title": "Hillwood Breaks Ground On 1M-Square-Foot Baytown Warehouse Near Port - Hoodline",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTM5NHlFS0hkbXdDQ19xY0tBS0JoZkFSQkhwdnpFZ2xFbWw3Yk5jdkFrX3Q0TFR4RWlHbXJsWVBSVEVBc2lZb1gwd3JLb0FjYmVGQXBDTzBlWWFMNkh1bkxRdG9qTkhhbGdCZmdqUkxxa0RmWWEzYTd5QkJLa2Vrcm9FQzZaenlBZi1Od0FVb3pfMTdLXzhUb212MWhBNDA?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T15:06:54.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Texas.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "new york toran law protects hindu door displays jay ho com": {
+    "title": "New York Toran Law Protects Hindu Door Displays - jay-ho.com",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHVmtvTDE3SjFoZFUtanNHb1djSEZYYk54cnZPaUl5OEUzOFAxR0w4OHpnNkd4LXdSamtrZUJ2NWUyRHFQWThOaDVBaDlKYnpqQXFxMVFlSXQyZmxWVVJuU0dvMWVUSkIya255MmMtOEdDV0dRbTk2VDR3?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T13:13:51.000Z",
+    "category": "law",
+    "importance": 0,
+    "reason": "New York law.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "older homeowners in california oregon washington and minnesota can put off paying property taxes through a state backed loan and california s window closes feb 10": {
+    "title": "Older homeowners in California, Oregon, Washington and Minnesota can put off paying property taxes through a state-backed loan, and California’s window closes Feb. 10 - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNbFh3LXgzajJxU3p1TGFlVmZvZFdkeGxsTXpFMWNTalZRUFB5eTFZZHJ1MVFIX0MyU1g4TkVGbVk4OUlsXzFIRXNieE04cm9GcU10T01NaUR5dExWdTFGaUxPa0NueE85amxVZi1tZEJJd0stbHFnRDRLX1F3cU9NU0VQX0c4dm9JRmNHb1RVclU1SXNNS2tka1FQSHdrMGd1X2xnREFGVWtoSVVjTUthaTJRRzF3dzFpZ0VpVGczbWhGNDRuTDZwSXYyb2Z2a2F4VDUtOXlSTnVNOTd6bnJIUUFGTHNicTJ3MlFJbHFpZ3E2WDlscG0wMzZHMDFaMFlHblFJMkFKanlxb1JjdnREdlRNYjRDQjlWOThyVDlpLWhhc2x2cUE1NUh6WEw4em9wb05Nay1yNXhrR0FvUlV3TkNGeTBuMFlsLVZBYkRRWnI?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T12:39:42.000Z",
+    "category": "property_tax",
+    "importance": 8,
+    "reason": "California senior property tax postponement deadline Feb. 10 applies to Bay Area homeowners.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "elon musk left california for texas in 2020 california voters just made the top tax rates he left behind permanent": {
+    "title": "Elon Musk Left California for Texas in 2020. California Voters Just Made the Top Tax Rates He Left Behind Permanent - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYXhOX050V0tCVzdyMTMzLUpQY3lPR3Z3dE9iLUk4aXozeTFaaTMtUGJKT3Z5TC11VlZRa2dHRjgxckVoYTN4OEZuRndfd0l2NEFSMGVmTVBlSGV5b3g0VUg1RzAzX29fb2hVTzdNRHBqQ3RaUDNSNW9jRGZQS3U2dWgxNGRGQWtKZHhtU2NpUnRXdlYyTkpvRVNRWUkydFlLeDEyYkpwY19QYTFhZnpXQzVnQTJPeV9NSDBjSzN0ZjVfOVFFeGxCZEVBVHp6Q2lweks2WVZaZzcxVjN2WUJnWnpEa1FrTVpEcXRQZFZHbUtDSzlhV19XWg?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T09:03:00.000Z",
+    "category": "law",
+    "importance": 4,
+    "reason": "California top income tax rates made permanent; indirect housing effect.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "pet rent laws in maryland what landlords can charge and what tenants can push back on": {
+    "title": "Pet Rent Laws in Maryland: What Landlords Can Charge and What Tenants Can Push Back On - NewsBreak: Local News & Alerts",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM0lmUWJkN1lOd1U2NS1JaDhETmtEeHpaWk1zNE0yMXdXM1dwcWY1SHR5aEdqQ1NMTGZWdWlEODBPTTExNTBDX1NpQUdEZ3ZSQXFfVkZlQ1JMaUg2cEg4MzZDOUtQUUJzMGVhS2ZsWjNVU3F2bmhRUDFmb1RFeno4TnhIdTJOaV9mWXpTTDh4VlNfaUNBZFVhVE03N2hBa1V6enRPSDNqdlA0TlhNWlAzcWVNeFF3SnpsTDRmcXdWUHBIVWRUWDJyWTZrd1RoWEhsZk1pRENmTnA5TEdTUHJnVEVTRTJ4ek0?oc=5",
+    "source": "Google News",
+    "published": "2026-12-19T02:21:11.000Z",
+    "category": "law",
+    "importance": 0,
+    "reason": "Maryland.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "norcal mansion near lake tahoe hits market with 22m ask": {
+    "title": "NorCal mansion near Lake Tahoe hits market with $22M ask",
+    "link": "https://therealdeal.com/san-francisco/2026/12/18/truckee-home-near-lake-tahoe-lists-for-22-million-2/",
+    "source": "TRD Staff",
+    "published": "2026-12-18T22:15:45.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Tahoe luxury listing.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "california homeowners face years of legal hell as 100 paperwork lets strangers claim their properties": {
+    "title": "California homeowners face years of legal hell as $100 paperwork lets strangers claim their properties - AOL.com",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX0MtOTRMcVZiaUFjd1E3dk54NUVEWmNIYkFGSndKQUxLS3dmSzFwZGdxNzMxU1ZBOFZ5cVMyejRIVDZ2enFmaHRfbThScUgwaTNiYm1xRmxSSXNvUWdSMGtMWGZyRmR6Qkp3TXRvNFZkVmVaZnRZTDVuWFRkVjRiSndkSEI5eGd0UUE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-18T21:53:45.000Z",
+    "category": "law",
+    "importance": 5,
+    "reason": "California title fraud loophole could affect Bay Area homeowners.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "binghamton council votes to exempt disabled veterans from city property taxes press sun bulletin": {
+    "title": "Binghamton Council votes to exempt disabled veterans from city property taxes - Press & Sun-Bulletin",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObF9QeXpxczk4NHNDNWR4emx6ZmoyOHd5MmhGeGYtb2tndWEyMGtRcmV6OVZBdUVzZVR5amZvYV92TTBiVkFMZEtEYktzbU94SDlTbjIwcVRQNGd6bDlKMjV1eThDX2VQeDh2M2ttSTdVNDFaQUdsNVNrR1VlSG9pLUUtTnJydmIxRjUyQU1yZE4tTkhqblIyLVF5RWtJeUVzVXZOUXdEQWp1NmEzdXRBMkZydlhJeEsxUW5zamMzeWJZdGFnaGVpTUpVNHlfOTVUSlF1aFVMc0MwdWRlVEkyYjBuclloRVdva0NtYjducGJfVWpVYXc?oc=5",
+    "source": "Google News",
+    "published": "2026-12-18T21:00:00.000Z",
+    "category": "property_tax",
+    "importance": 0,
+    "reason": "New York.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "napa valley estate featured in artificial comes to market at 39m": {
+    "title": "Napa Valley estate featured in “Artificial” comes to market at $39M",
+    "link": "https://therealdeal.com/san-francisco/2026/12/18/napa-valley-estate-co-owned-by-thomas-keller-listed/",
+    "source": "TRD Staff",
+    "published": "2026-12-18T19:27:34.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Napa celebrity listing.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "local investors bet 26m on bay area hotel rebound with san mateo buy": {
+    "title": "Local investors bet $26M on Bay Area hotel rebound with San Mateo buy",
+    "link": "https://therealdeal.com/san-francisco/2026/12/18/san-mateo-hotel-sells-as-bay-area-lodging-market-recovers/",
+    "source": "TRD Staff",
+    "published": "2026-12-18T18:38:35.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "Hotel commercial deal.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "california votes to ban quartz countertop production over deadly lung disease": {
+    "title": "California Votes to Ban Quartz Countertop Production Over Deadly Lung Disease - Law Commentary",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWl0WkkteEd0WUdILXN2aDRZanlOeDYyTDZ2RG9VeVdYSWJYd04yX2xLcWJ4Y2F4YWFoOV8zNmxSUlU4eUhEc3BpazNkUXk1M2hHSFJkcFhqVzE5WGUyeDNnQ25KZmdnT19iODBpeGxVREpOVFJwN3VhLWlZLURjczVfS09neDVRX3ZPb0dmSnRjcDQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-18T17:59:00.000Z",
+    "category": "law",
+    "importance": 3,
+    "reason": "Quartz countertop ban may affect remodeling.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "layoff tracker eyepoint reorganizes again slashing 59 of workforce": {
+    "title": "Layoff Tracker: EyePoint reorganizes again, slashing 59% of workforce - BioSpace",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+    "source": "Google News",
+    "published": "2026-12-18T12:45:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Biotech layoffs.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "newbond becomes sf s largest hotel owner with 235m soma buy": {
+    "title": "Newbond becomes SF’s largest hotel owner with $235M SoMa buy",
+    "link": "https://therealdeal.com/san-francisco/2026/12/17/newbond-buys-san-francisco-hyatt-for-235-million/",
+    "source": "TRD Staff",
+    "published": "2026-12-17T23:30:00.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "SF hotel deal.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "new state laws take effect in pennsylvania in 2027 here s what to know": {
+    "title": "New state laws take effect in Pennsylvania in 2027. Here’s what to know - WHYY",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Wam9BT1dGbXh2OTBQT0dsVTN5QTZtZ3ZMdGR3VDliYmVzZkxhaUV2MDRNbndWVEJ6WGZNQ1RISW5LY2tNV2NhYkVseUFFRjl6bkJtems3ZGs4ME1ObjM5Rk92WQ?oc=5",
+    "source": "Google News",
+    "published": "2026-12-17T23:13:57.000Z",
+    "category": "law",
+    "importance": 0,
+    "reason": "Pennsylvania.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "google inks one of sf s largest office leases of 2026 with 519k sf across two deals": {
+    "title": "Google inks one of SF’s largest office leases of 2026 with 519K sf across two deals",
+    "link": "https://therealdeal.com/san-francisco/2026/12/17/google-signs-massive-dual-san-francisco-office-leases/",
+    "source": "TRD Staff",
+    "published": "2026-12-17T22:11:45.000Z",
+    "category": "market",
+    "importance": 3,
+    "reason": "Major Google SF office lease, indirect.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "everpure joins tech firms upsizing in santa clara with 100k sf lease deal": {
+    "title": "Everpure joins tech firms upsizing in Santa Clara with 100K sf lease deal",
+    "link": "https://therealdeal.com/san-francisco/2026/12/17/everpure-signs-office-lease-expansion-in-santa-clara/",
+    "source": "TRD Staff",
+    "published": "2026-12-17T19:08:05.000Z",
+    "category": "development",
+    "importance": 5,
+    "reason": "Santa Clara headquarters expansion at Santa Clara Square.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "silicon valley real estate power couple seeking 20m for palo alto mansion": {
+    "title": "Silicon Valley real estate power couple seeking $20M for Palo Alto mansion",
+    "link": "https://therealdeal.com/san-francisco/2026/12/17/real-estate-couple-lists-palo-alto-mansion-for-20-million/",
+    "source": "Kennedy Zak",
+    "published": "2026-12-17T18:21:18.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Celebrity mansion listing.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "mccall approves final plans for 28 unit dawson trails subdivision": {
+    "title": "McCall approves final plans for 28-unit Dawson Trails subdivision - Citizen Portal AI",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnFmbEpSb05ZRnllZVJtdzJvdWZ5dXVocmlUMEZKOVRTRHhMWG5RTGVKSF9lN1JaVW5hb2IxOVVtb3IyRXFHVGEtMGVNaW44QkV0R2VjQlFwdFFpSnY3WWViNFFOMlY2dTJ0UmJQamViTVpIR29FcWo5b2tzM2M2QURnbDAtXzQzM2VZZ3N1OFRSZTlySUNWcDNCWUhncUdaYnVoYXVpZFVxa1ht?oc=5",
+    "source": "Google News",
+    "published": "2026-12-17T08:00:00.000Z",
+    "category": "development",
+    "importance": 0,
+    "reason": "Idaho.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "greenville council approves updates to waterworks capital projects": {
+    "title": "Greenville council approves updates to waterworks capital projects - Citizen Portal AI",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVFwOWxnZEZKYXNwWE43SDI5a0p0MnBjcE5ha2VWREZwc0t2a2FpZUJpNUpDcmlaeDR6ZjdwVWVBb21vNTA3Z2VMNzA0WjVVUzlfczZxZ05aVVQtVm5hQ2c4YUdCa0hKdmRndk1LYnJfQXdjOW5vaFVYVTBHMTFqQy10V3Z2Q3dURmpfRVJmY3YtenhtemdkejFHYlVfeTJkbmNVUjlZOEJ1MllESVE?oc=5",
+    "source": "Google News",
+    "published": "2026-12-17T08:00:00.000Z",
+    "category": "other",
+    "importance": 0,
+    "reason": "Out of region.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
+    "covered": false
+  },
+  "oxford buys sf office tower for 118m in city debut": {
+    "title": "Oxford buys SF office tower for $118M in city debut",
+    "link": "https://therealdeal.com/san-francisco/2026/12/16/oxford-buys-first-san-francisco-office-for-118-million/",
+    "source": "TRD Staff",
+    "published": "2026-12-17T00:04:10.000Z",
+    "category": "market",
+    "importance": 0,
+    "reason": "SF commercial office deal.",
+    "firstSeen": "2026-12-20T18:57:52.879Z",
     "covered": false
   }
 }
